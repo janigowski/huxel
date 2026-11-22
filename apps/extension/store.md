@@ -47,16 +47,13 @@ Certify that user data is not sold, is not used for a purpose other than control
 
 ## Test instructions
 
-The screens before a bridge is linked can be reviewed without hardware.
+No test account or login. A bridge is required only to finish linking.
 
-1. Install the extension and open the toolbar popup.
-2. The popup shows an address field, Find, and Allow access. The address is saved in this browser. Find contacts discovery.meethue.com.
-3. Enter an address, or use Find when a bridge is registered for this network. Allow access asks for permission to that one https origin. If the popup closes, reopen it. The address is kept.
-4. The next screen asks for the link button on the bridge, then Connect bridge. Without a press in the last 30 seconds, the bridge rejects the link and the popup stays on this screen.
-5. The bridge certificate is not trusted by default. Open `https://<bridge address>` in a tab, choose Advanced, then Proceed, and return to the popup.
-6. After linking, the popup lists rooms, zones, and lights. Forget bridge removes the saved key.
-
-Steps 4 to 6 need a Hue bridge on the same network. There is no test account. The extension has no login.
+1. Open the popup. It calls discovery.meethue.com, or enter an address and click Use this address.
+2. Click Allow access for that one https origin. If the popup closes, reopen it; the address is kept.
+3. Open https://<address>, choose Advanced, then Proceed, and reopen the popup.
+4. Press the link button, then Connect bridge within 30 seconds.
+5. Rooms, zones, and lights appear. Forget bridge removes the key.
 
 ## Still entered in the dashboard
 
